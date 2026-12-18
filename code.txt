@@ -1,0 +1,9 @@
+amazon-india-sales-dashboard/
+├── README.md
+├── data/
+│   └── Amazon_India_Clean_Data.csv
+├── dashboard/
+│   └── Amazon_India_Sales_Dashboard.xlsx
+└── screenshots/
+    ├── dashboard.png
+    └── dashboard.pdf
